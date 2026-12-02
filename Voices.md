@@ -1,16 +1,25 @@
 # Voices
 
-- **Pick a voice** by clicking it. There are 23 built-in voices, including Deep, Demon, Chipmunk, Robot, Alien, Hard Tune, Pop Star, Radio, Walkie-talkie, Cave, Ghost and Underwater.
+- **Home screen:** shows your pinned voices. Click **Voice library** to search and browse every voice by category, and click the 📌 pin to add or remove a voice from your home screen. Voices you make are pinned automatically.
+- **Random:** picks a surprise voice (also Shift+R).
+- **Voice keys:** give any pinned voice its own key in Settings → Shortcuts.
+- **Pick a voice** by clicking it. There are 32 built-in voices in 7 categories, including Deep, Demon, Zombie, Chipmunk, Elf, Robot, Cyborg, Alien, Hard Tune, Choir, Radio, Walkie-talkie, Cave, Ghost and Underwater.
 - **Turn the effect off:** the **Voice effect** switch at the top switches between the effect and your normal voice. The soundboard and music keep working either way.
 - **Hear yourself:** turn on **Hear myself** in the Mix panel. Use headphones to avoid echo.
 
 ## Autotune
 
-Autotune snaps your voice to the nearest musical note.
+Autotune snaps your voice to the nearest musical note. It's real autotune: it rebuilds your voice one vibration at a time, right on the note (the same technique studio pitch correctors use). Your voice keeps its own tone, but the pitch comes out flat and perfectly on the note, with the classic jump between notes.
 
 - Try the **Hard Tune** voice (instant, robotic snap) or **Pop Star** (tuned, with a little echo).
 - Add it to any voice in the editor: **Autotune** sets the strength (100% = instant snap; lower = more natural), **Tune key** and **Tune scale** choose which notes it snaps to. **Chromatic** works with anything; pick a key and Major/Minor to match a song.
+- **Robot tune** (optional) adds a buzzy, synth-like layer on the same notes, shaped by your voice. Robo Singer uses it; the other voices don't.
+- While it's on, a readout under the voice name shows the note you sang, the note it snaps to, and how much of your voice it tuned.
+- **Hear what autotune does** (under the voice name) plays an example: a voice sliding up and down, then the same voice snapped onto notes. Use **Test my voice** to hear your own autotuned voice the way your friends do.
+
+![Autotune readout](https://raw.githubusercontent.com/michaeljierjian/EasyBrowserVoiceChanger/main/extension/studio/whatsnew/2.0.0-autotune.webp)
 - It works best when you sing or hum. Speech gets a fun, robotic wobble.
+- If autotune or pitch voices don't work in your browser, turn off **Settings → Audio → Smooth pitch shifter** to use the basic version.
 
 ## Make your own
 
